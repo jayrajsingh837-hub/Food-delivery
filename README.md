@@ -1,6 +1,6 @@
 # 🍔 Food Ordering Website
 
-A responsive food ordering website with a dynamic menu and a slide-in shopping cart, built with HTML, CSS and vanilla JavaScript (no frameworks).
+A responsive food ordering website with a dynamic menu and a  slide-in shopping cart, built with HTML, CSS and vanilla JavaScript (no frameworks).
 
 🔗 *Live Demo:* [https://fooddelivery-jaii4.vercel.app/] (https://fooddelivery-jaii4.vercel.app/)
 
