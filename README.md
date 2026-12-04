@@ -9,9 +9,9 @@ A responsive food ordering website with a dynamic menu and a  slide-in shopping 
 
 ## 📖 About the Project
 
-I built this project to strengthen my front-end fundamentals and practise building a real, working interface from scratch. The goal was to understand how a  shopping cart works under the hood: fetching  data, rendering it to the page, and keeping the UI and the totals in sync, all without relying on a framework.
+I built this project to strengthen my front-end fundamentals and practise building a real, working interface from scratch. The goal was to understand how a  shopping cart works under the hood: fetching  data, rendering it to the page, and keeping the UI and the totals in sync, all without  relying on a framework.
 
-## ✨ Features
+## ✨ Features 
 
 •⁠  ⁠*Responsive design* for desktop, tablet and mobile
 •⁠  ⁠*Dynamic menu*: products are loaded from ⁠ products.json ⁠ using the Fetch API
